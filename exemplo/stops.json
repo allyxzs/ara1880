@@ -1,0 +1,64 @@
+{
+  "stops": [
+    {
+      "name": "Central Platform",
+      "gap_cm": 3,
+      "step_cm": 1,
+      "ramp": true,
+      "tactile": true,
+      "audio": true,
+      "elevator": true,
+      "lighting": 5
+    },
+    {
+      "name": "Riverside",
+      "gap_cm": 9,
+      "step_cm": 6,
+      "ramp": false,
+      "tactile": true,
+      "audio": false,
+      "elevator": false,
+      "lighting": 3
+    },
+    {
+      "name": "Old Town",
+      "gap_cm": 14,
+      "step_cm": 12,
+      "ramp": false,
+      "tactile": false,
+      "audio": false,
+      "elevator": false,
+      "lighting": 2
+    },
+    {
+      "name": "University",
+      "gap_cm": 5,
+      "step_cm": 2,
+      "ramp": true,
+      "tactile": true,
+      "audio": true,
+      "elevator": true,
+      "lighting": 4
+    },
+    {
+      "name": "Market Square",
+      "gap_cm": 7,
+      "step_cm": 4,
+      "ramp": true,
+      "tactile": false,
+      "audio": true,
+      "elevator": false,
+      "lighting": 4
+    },
+    {
+      "name": "Airport Link",
+      "gap_cm": 2,
+      "step_cm": 0,
+      "ramp": true,
+      "tactile": true,
+      "audio": true,
+      "elevator": true,
+      "lighting": 5
+    }
+  ]
+}
